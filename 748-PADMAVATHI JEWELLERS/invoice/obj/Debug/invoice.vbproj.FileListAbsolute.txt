@@ -1,0 +1,1087 @@
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\invoice.exe.manifest
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\invoice.application
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\invoice.exe
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\invoice.pdb
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\invoice.xml
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.Shared.dll
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\FlashControlV71.dll
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\stdole.dll
+E:\asterix technology\invoice\pamadi-gold\invoice\bin\Debug\ShockwaveFlashObjects.dll
+E:\asterix technology\invoice\pamadi-gold\invoice\obj\Debug\invoice.Form1.resources
+E:\asterix technology\invoice\pamadi-gold\invoice\obj\Debug\invoice.Resources.resources
+E:\asterix technology\invoice\pamadi-gold\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+E:\asterix technology\invoice\pamadi-gold\invoice\obj\Debug\invoice.exe.manifest
+E:\asterix technology\invoice\pamadi-gold\invoice\obj\Debug\invoice.application
+E:\asterix technology\invoice\pamadi-gold\invoice\obj\Debug\invoice.exe
+E:\asterix technology\invoice\pamadi-gold\invoice\obj\Debug\invoice.xml
+E:\asterix technology\invoice\pamadi-gold\invoice\obj\Debug\invoice.pdb
+E:\asterix technology\invoice copy\pamadi-gold\invoice\obj\Debug\invoice.exe
+E:\asterix technology\invoice copy\pamadi-gold\invoice\obj\Debug\invoice.xml
+E:\asterix technology\invoice copy\pamadi-gold\invoice\obj\Debug\invoice.pdb
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\invoice.exe.manifest
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\invoice.application
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\invoice.exe
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\invoice.pdb
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\invoice.xml
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\CrystalDecisions.Shared.dll
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\FlashControlV71.dll
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\stdole.dll
+E:\asterix technology\invoice copy\pamadi-gold\invoice\bin\Debug\ShockwaveFlashObjects.dll
+E:\asterix technology\invoice copy\pamadi-gold\invoice\obj\Debug\invoice.Form1.resources
+E:\asterix technology\invoice copy\pamadi-gold\invoice\obj\Debug\invoice.Resources.resources
+E:\asterix technology\invoice copy\pamadi-gold\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+E:\asterix technology\invoice copy\pamadi-gold\invoice\obj\Debug\invoice.exe.manifest
+E:\asterix technology\invoice copy\pamadi-gold\invoice\obj\Debug\invoice.application
+E:\asterix technology\invoice copy\pamadi-gold\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\obj\Debug\invoice.exe
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\obj\Debug\invoice.xml
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\obj\Debug\invoice.pdb
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\invoice.exe.manifest
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\invoice.application
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\invoice.exe
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\invoice.pdb
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\invoice.xml
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\FlashControlV71.dll
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\stdole.dll
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\obj\Debug\invoice.Form1.resources
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\obj\Debug\invoice.Resources.resources
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\obj\Debug\invoice.exe.manifest
+C:\Users\USER\Desktop\ganesh\ganesh\pamadi-gold\invoice\obj\Debug\invoice.application
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\obj\Debug\invoice.exe
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\obj\Debug\invoice.xml
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\obj\Debug\invoice.pdb
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\invoice.exe.manifest
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\invoice.application
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\invoice.exe
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\invoice.pdb
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\invoice.xml
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\FlashControlV71.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\stdole.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\obj\Debug\invoice.Form1.resources
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\obj\Debug\invoice.Resources.resources
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\obj\Debug\invoice.exe.manifest
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\pamadi-gold\invoice\obj\Debug\invoice.application
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\obj\Debug\invoice.exe
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\obj\Debug\invoice.xml
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\obj\Debug\invoice.pdb
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\invoice.exe.manifest
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\invoice.application
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\invoice.exe
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\invoice.pdb
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\invoice.xml
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.Shared.dll
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\FlashControlV71.dll
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\stdole.dll
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\bin\Debug\ShockwaveFlashObjects.dll
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\obj\Debug\invoice.Form1.resources
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\obj\Debug\invoice.Resources.resources
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\obj\Debug\invoice.exe.manifest
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\obj\Debug\invoice.application
+D:\Invoice GST\Ganesh\invoice\pamadi-gold\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\obj\Debug\invoice.exe
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\obj\Debug\invoice.xml
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\obj\Debug\invoice.pdb
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\invoice.exe.manifest
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\invoice.application
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\invoice.exe
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\invoice.pdb
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\invoice.xml
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\CrystalDecisions.Shared.dll
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\FlashControlV71.dll
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\stdole.dll
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\bin\Debug\ShockwaveFlashObjects.dll
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\obj\Debug\invoice.Form1.resources
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\obj\Debug\invoice.Resources.resources
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\obj\Debug\invoice.exe.manifest
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\obj\Debug\invoice.application
+D:\Invoice GST\Ganesh\invoice\deepak jewels\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels\invoice\obj\Debug\invoice.exe
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels\invoice\obj\Debug\invoice.xml
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels\invoice\obj\Debug\invoice.pdb
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\invoice.exe.manifest
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\invoice.application
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\invoice.exe
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\invoice.pdb
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\invoice.xml
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\CrystalDecisions.Shared.dll
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\FlashControlV71.dll
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\stdole.dll
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\bin\Debug\ShockwaveFlashObjects.dll
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\obj\Debug\invoice.Form1.resources
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\obj\Debug\invoice.Resources.resources
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\obj\Debug\invoice.exe.manifest
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\obj\Debug\invoice.application
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\obj\Debug\invoice.exe
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\obj\Debug\invoice.xml
+D:\ASTERIX\invoice\GST_INVOICE\deepak jewels - Copy\invoice\obj\Debug\invoice.pdb
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.exe
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.xml
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.pdb
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\invoice.exe.manifest
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\invoice.application
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\invoice.exe
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\invoice.pdb
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\invoice.xml
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.Shared.dll
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\FlashControlV71.dll
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\stdole.dll
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\ShockwaveFlashObjects.dll
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.Form1.resources
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.Resources.resources
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.exe.manifest
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.application
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\invoice.exe.manifest
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\invoice.application
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\invoice.exe
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\invoice.pdb
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\invoice.xml
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.Shared.dll
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\FlashControlV71.dll
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\stdole.dll
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\ShockwaveFlashObjects.dll
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.Form1.resources
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.Resources.resources
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.exe.manifest
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.application
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.exe
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.xml
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.pdb
+D:\ASTERIX\invoice\GST_INVOICE\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+D:\ASTERIX\invoice\CROSS_TAB\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\invoice.exe.manifest
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\invoice.application
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\invoice.exe
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\invoice.pdb
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\invoice.xml
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\FlashControlV71.dll
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\stdole.dll
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.Form1.resources
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.Resources.resources
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.exe.manifest
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.application
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.exe
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.xml
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.pdb
+C:\Users\manju\Desktop\NEW invoice\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\invoice.exe.manifest
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\invoice.application
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\invoice.exe
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\invoice.pdb
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\invoice.xml
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.Shared.dll
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\FlashControlV71.dll
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\stdole.dll
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\bin\Debug\ShockwaveFlashObjects.dll
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.Form1.resources
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.Resources.resources
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.exe.manifest
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.application
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.exe
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.xml
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.pdb
+D:\ASTERIX\invoice\latesh\Sri mahalakshmi_jewellers_tumkur\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\obj\Debug\invoice.exe
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\obj\Debug\invoice.xml
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\obj\Debug\invoice.pdb
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\invoice.exe.manifest
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\invoice.application
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\invoice.exe
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\invoice.pdb
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\invoice.xml
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\CrystalDecisions.Shared.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\FlashControlV71.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\stdole.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\bin\Debug\ShockwaveFlashObjects.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\obj\Debug\invoice.Form1.resources
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\obj\Debug\invoice.Resources.resources
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\obj\Debug\invoice.exe.manifest
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)\invoice\obj\Debug\invoice.application
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\invoice.exe.manifest
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\invoice.application
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\invoice.exe
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\invoice.pdb
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\invoice.xml
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.Shared.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\FlashControlV71.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\stdole.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\ShockwaveFlashObjects.dll
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.Form1.resources
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.Resources.resources
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.exe.manifest
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.application
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.exe
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.xml
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.pdb
+D:\ASTERIX\invoice\latesh\hubli_wholesale\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.exe
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.xml
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.pdb
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\invoice.exe.manifest
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\invoice.application
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\invoice.exe
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\invoice.pdb
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\invoice.xml
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.Shared.dll
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\FlashControlV71.dll
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\stdole.dll
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\ShockwaveFlashObjects.dll
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.Form1.resources
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.Resources.resources
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.exe.manifest
+D:\RESTORE\sahanatodaysinvoice\WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.application
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\invoice.exe.manifest
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\invoice.application
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\invoice.exe
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\invoice.pdb
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\invoice.xml
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.Shared.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\FlashControlV71.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\stdole.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\ShockwaveFlashObjects.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.Form1.resources
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.Resources.resources
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.exe.manifest
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.application
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.exe
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.xml
+E:\asterix files\NEW invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.pdb
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.exe
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.xml
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.pdb
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\invoice.exe.manifest
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\invoice.application
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\invoice.exe
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\invoice.pdb
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\invoice.xml
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.Shared.dll
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\System.Web.Services.dll
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\FlashControlV71.dll
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\stdole.dll
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\bin\Debug\ShockwaveFlashObjects.dll
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.Form1.resources
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.Resources.resources
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.exe.manifest
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.application
+C:\passion\Invoice\seema WHOLE SALE HUBLLI(REF MLJ)_Main\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\obj\Debug\invoice.exe
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\obj\Debug\invoice.xml
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\obj\Debug\invoice.pdb
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\invoice.exe.manifest
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\invoice.application
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\invoice.exe
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\invoice.pdb
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\invoice.xml
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.Shared.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\FlashControlV71.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\stdole.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\bin\Debug\ShockwaveFlashObjects.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\obj\Debug\invoice.Form1.resources
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\obj\Debug\invoice.Resources.resources
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\obj\Debug\invoice.exe.manifest
+E:\asterix files\NEW invoice\seema WHOLE SALE-ano\invoice\obj\Debug\invoice.application
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\obj\Debug\invoice.exe
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\obj\Debug\invoice.xml
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\obj\Debug\invoice.pdb
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\invoice.exe.manifest
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\invoice.application
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\invoice.exe
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\invoice.pdb
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\invoice.xml
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.Shared.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\FlashControlV71.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\stdole.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\bin\Debug\ShockwaveFlashObjects.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\obj\Debug\invoice.Form1.resources
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\obj\Debug\invoice.Resources.resources
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\obj\Debug\invoice.exe.manifest
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\seema WHOLE SALE-ano\invoice\obj\Debug\invoice.application
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\obj\Debug\invoice.exe
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\obj\Debug\invoice.xml
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\obj\Debug\invoice.pdb
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\invoice.exe.manifest
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\invoice.application
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\invoice.exe
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\invoice.pdb
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\invoice.xml
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.Shared.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\FlashControlV71.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\stdole.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\bin\Debug\ShockwaveFlashObjects.dll
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\obj\Debug\invoice.Form1.resources
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\obj\Debug\invoice.Resources.resources
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\obj\Debug\invoice.exe.manifest
+E:\asterix files\NEW invoice\seema WHOLE SALE-bijapur\invoice\obj\Debug\invoice.application
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\obj\Debug\invoice.exe
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\obj\Debug\invoice.xml
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\obj\Debug\invoice.pdb
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\invoice.exe.manifest
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\invoice.application
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\invoice.exe
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\invoice.pdb
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\invoice.xml
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.Shared.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\FlashControlV71.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\stdole.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\bin\Debug\ShockwaveFlashObjects.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\obj\Debug\invoice.Form1.resources
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\obj\Debug\invoice.Resources.resources
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\obj\Debug\invoice.exe.manifest
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\seema WHOLE SALE-bijapur\invoice\obj\Debug\invoice.application
+E:\asterix files\NEW invoice\seema-bijapur\invoice\obj\Debug\invoice.exe
+E:\asterix files\NEW invoice\seema-bijapur\invoice\obj\Debug\invoice.xml
+E:\asterix files\NEW invoice\seema-bijapur\invoice\obj\Debug\invoice.pdb
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\invoice.exe.manifest
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\invoice.application
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\invoice.exe
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\invoice.pdb
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\invoice.xml
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\CrystalDecisions.Shared.dll
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\FlashControlV71.dll
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\stdole.dll
+E:\asterix files\NEW invoice\seema-bijapur\invoice\bin\Debug\ShockwaveFlashObjects.dll
+E:\asterix files\NEW invoice\seema-bijapur\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+E:\asterix files\NEW invoice\seema-bijapur\invoice\obj\Debug\invoice.Form1.resources
+E:\asterix files\NEW invoice\seema-bijapur\invoice\obj\Debug\invoice.Resources.resources
+E:\asterix files\NEW invoice\seema-bijapur\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+E:\asterix files\NEW invoice\seema-bijapur\invoice\obj\Debug\invoice.exe.manifest
+E:\asterix files\NEW invoice\seema-bijapur\invoice\obj\Debug\invoice.application
+E:\asterix files\NEW invoice\nirmal jewells\invoice\obj\Debug\invoice.exe
+E:\asterix files\NEW invoice\nirmal jewells\invoice\obj\Debug\invoice.xml
+E:\asterix files\NEW invoice\nirmal jewells\invoice\obj\Debug\invoice.pdb
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\invoice.exe.manifest
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\invoice.application
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\invoice.exe
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\invoice.pdb
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\invoice.xml
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\CrystalDecisions.Shared.dll
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\FlashControlV71.dll
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\stdole.dll
+E:\asterix files\NEW invoice\nirmal jewells\invoice\bin\Debug\ShockwaveFlashObjects.dll
+E:\asterix files\NEW invoice\nirmal jewells\invoice\obj\Debug\invoice.Form1.resources
+E:\asterix files\NEW invoice\nirmal jewells\invoice\obj\Debug\invoice.Resources.resources
+E:\asterix files\NEW invoice\nirmal jewells\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+E:\asterix files\NEW invoice\nirmal jewells\invoice\obj\Debug\invoice.exe.manifest
+E:\asterix files\NEW invoice\nirmal jewells\invoice\obj\Debug\invoice.application
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.exe
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.xml
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.pdb
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\invoice.exe.manifest
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\invoice.application
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\invoice.exe
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\invoice.pdb
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\invoice.xml
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.Shared.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\FlashControlV71.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\stdole.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\ShockwaveFlashObjects.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.Form1.resources
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.Resources.resources
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.exe.manifest
+E:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.application
+E:\asterix files\NEW invoice\nirmal jewells\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\invoice.exe.manifest
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\invoice.application
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\invoice.exe
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\invoice.pdb
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\invoice.xml
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.Shared.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\FlashControlV71.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\stdole.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\ShockwaveFlashObjects.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.Form1.resources
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.Resources.resources
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.exe.manifest
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.application
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.exe
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.xml
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.pdb
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.exe
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.xml
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.pdb
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\invoice.exe.manifest
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\invoice.application
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\invoice.exe
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\invoice.pdb
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\invoice.xml
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.Shared.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\FlashControlV71.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\stdole.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\bin\Debug\ShockwaveFlashObjects.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.Form1.resources
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.Resources.resources
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.exe.manifest
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.application
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\nirmal jewells\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\invoice.exe.manifest
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\invoice.application
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\invoice.exe
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\invoice.pdb
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\invoice.xml
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.Shared.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\FlashControlV71.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\stdole.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\bin\Debug\ShockwaveFlashObjects.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\obj\Debug\invoice.Form1.resources
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\obj\Debug\invoice.Resources.resources
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\obj\Debug\invoice.exe.manifest
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\obj\Debug\invoice.application
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\obj\Debug\invoice.exe
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\obj\Debug\invoice.xml
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\obj\Debug\invoice.pdb
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.exe
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.xml
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.pdb
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.exe.manifest
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.application
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.exe
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.pdb
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.xml
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.Shared.dll
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\FlashControlV71.dll
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\stdole.dll
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\ShockwaveFlashObjects.dll
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.Form1.resources
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.Resources.resources
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.exe.manifest
+E:\SHARMILA INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.application
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.exe
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.xml
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.pdb
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.exe.manifest
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.application
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.exe
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.pdb
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.xml
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.Shared.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\FlashControlV71.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\stdole.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\ShockwaveFlashObjects.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.Form1.resources
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.Resources.resources
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.exe.manifest
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.application
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.exe.manifest
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.application
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.exe
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.pdb
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.xml
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.Shared.dll
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\FlashControlV71.dll
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\stdole.dll
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\ShockwaveFlashObjects.dll
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.Form1.resources
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.Resources.resources
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.exe.manifest
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.application
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.exe
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.xml
+E:\INVOICES\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.pdb
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.exe
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.xml
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.pdb
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.exe.manifest
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.application
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.exe
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.pdb
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.xml
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.Shared.dll
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\FlashControlV71.dll
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\stdole.dll
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\ShockwaveFlashObjects.dll
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.Form1.resources
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.Resources.resources
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.exe.manifest
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.application
+E:\INVOICES\15-11-2023 onward\HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.exe
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.xml
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.pdb
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.exe.manifest
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.application
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.exe
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.pdb
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.xml
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.Shared.dll
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\FlashControlV71.dll
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\stdole.dll
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\ShockwaveFlashObjects.dll
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.Form1.resources
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.Resources.resources
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.exe.manifest
+E:\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.application
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.exe
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.xml
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.pdb
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.exe.manifest
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.application
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.exe
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.pdb
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\invoice.xml
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\FlashControlV71.dll
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\stdole.dll
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.Form1.resources
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.Resources.resources
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.exe.manifest
+C:\Users\user\Downloads\21-10-2024\21-10-2024\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.application
+D:\UPDATED INVOICES\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.exe
+D:\UPDATED INVOICES\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.xml
+D:\UPDATED INVOICES\542-HEERA-VARTHUR\HEERA-VARTHUR\invoice\obj\Debug\invoice.pdb
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\HEERA-VARTHUR\invoice\obj\Debug\invoice.exe
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\HEERA-VARTHUR\invoice\obj\Debug\invoice.xml
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\HEERA-VARTHUR\invoice\obj\Debug\invoice.pdb
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\obj\Debug\invoice.exe
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\obj\Debug\invoice.xml
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\obj\Debug\invoice.pdb
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\invoice.exe.manifest
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\invoice.application
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\invoice.exe
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\invoice.pdb
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\invoice.xml
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\CrystalDecisions.Shared.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\FlashControlV71.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\stdole.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\bin\Debug\ShockwaveFlashObjects.dll
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\obj\Debug\invoice.Form1.resources
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\obj\Debug\invoice.Resources.resources
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\obj\Debug\invoice.vbproj.GenerateResource.Cache
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\obj\Debug\invoice.exe.manifest
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\obj\Debug\invoice.application
+D:\Daily_invoice_changes\kumudu invoice_NEW_CUST\padmavathi jewellers\invoice\obj\Debug\invoice.vbprojResolveAssemblyReference.cache
